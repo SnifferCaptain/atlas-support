@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- 支持页定稿：邮箱取自留形科技官网公开的售后咨询邮箱 support@manifoldtech.cn（如需换邮箱直接全文替换）。与同目录 privacy.html、third-party-notices.txt 一起上传到同一 OSS 目录即可互链。 -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manifold Atlas Support / 技术支持</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-inline-size: 46rem; margin-inline: auto; padding: 1.5rem clamp(1rem, 5vw, 2.5rem) 4rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-block-end: 2rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; }
+    h2 { margin-block: 1.4em .3em; font-size: 1.15rem; }
+    h3 { margin-block: 1em .2em; font-size: 1.02rem; }
+    p, li { overflow-wrap: anywhere; }
+    article + article { margin-block-start: 3rem; padding-block-start: 2rem; border-block-start: 1px solid GrayText; }
+    .box { padding: 1rem 1.2rem; border: 1px solid GrayText; border-radius: .6rem; margin-block: 1rem 1.5rem; }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Language / 语言">
+    <a href="#en-us" lang="en-US">English</a>
+    <a href="#zh-cn" lang="zh-CN">简体中文</a>
+  </nav>
+
+  <article id="en-us" lang="en-US" aria-labelledby="title-en">
+    <h1 id="title-en">Manifold Atlas Support</h1>
+    <p>Manifold Atlas is an on-device augmented reality viewer for pre-scanned indoor maps. It aligns a physical iPhone camera to a prior-scanned venue map and displays mapped point clouds and 3D venue scans over the live camera view.</p>
+
+    <div class="box">
+      <h2 style="margin-top:0">Contact Support / 联系我们</h2>
+      <p>Email: <a href="mailto:support@manifoldtech.cn">support@manifoldtech.cn</a></p>
+      <p>When reporting an issue, please include your iPhone model, iOS version, the map version shown in small gray text for the venue under Settings → Resource management (if the issue involves a specific map), and a short description of what you expected versus what happened.</p>
+      <p>Privacy Policy: <a href="../privacy/">Manifold Atlas Privacy Policy</a> (also available offline in the app at Settings → Privacy Policy).</p>
+      <p>Open-source &amp; third-party notices: <a href="../third-party-notices.txt">Third-Party License Notices and Attributions</a> (plain text).</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. How do I get a map? (Online source or ZIP import)</h3>
+    <p>Positioning neural models are already bundled with Manifold Atlas. You can use the pre-configured online sample source or import a ZIP package:</p>
+    <p>• Online map (no URL typing needed): On the home screen, tap the large venue name to open <strong>Select venue</strong>. Under <strong>Online maps</strong>, tap a venue (for example, <strong>留形总部v2</strong>) to select it and return to the home screen. Tap <strong>Enter venue</strong> to stream the map on demand, or tap <strong>Download offline</strong> on the home screen to download the full map into <strong>Local maps</strong> for offline use. You can also open <strong>Settings → Resource management</strong> to see online maps or manage local ones, and <strong>Settings → Map Sources</strong> to add your own HTTPS source URL.</p>
+    <p>• Import a ZIP package: Download the venue ZIP file in Safari and choose <strong>Save to Files</strong> (for example, to "On My iPhone"), or transfer it via AirDrop and save it to Files. Then open Manifold Atlas → <strong>Settings</strong> → <strong>Resource management</strong> → <strong>Import map</strong> (or tap <strong>Import map</strong> on the empty home screen), select the ZIP file, and wait for "Map imported".</p>
+
+    <h3>2. Why is the app not localizing when I enter a venue?</h3>
+    <p>Real camera relocalization matches the live camera view against the pre-scanned venue map. Please check:</p>
+    <p>• You are physically inside the venue where that map was scanned. Camera relocalization cannot succeed at a location that is not covered by the map.<br>
+    • Camera access is enabled in iOS <strong>Settings → Privacy &amp; Security → Camera</strong>.<br>
+    • Lighting is sufficient and distinctive landmarks are visible; move the iPhone slowly.<br>
+    • <strong>Virtual pose</strong> is turned OFF if you want real camera AR (in Settings under Developer mode).</p>
+    <p>If you are outside the mapped venue and only want to inspect the 3D map content, open <strong>Settings</strong>, turn ON <strong>Developer mode</strong>, and turn ON <strong>Virtual pose</strong> in the same group. Close Settings with the top-left back button, select a map on the home screen, and tap <strong>Enter venue</strong>. In Virtual pose, drag the bottom-left joystick to move and drag the 3D scene to look around. To exit, tap the top-left X and then <strong>Confirm exit</strong>. Virtual pose is locked while you are inside a venue; after exiting, you can turn it off in Settings.</p>
+
+    <h3>3. Camera permission was denied. What can I still use?</h3>
+    <p>Settings, the venue list, and Resource management remain available without camera access. The in-app notice shows <strong>Camera access denied</strong> with <strong>Open Settings</strong> and <strong>Back to venues</strong> buttons. Tap <strong>Open Settings</strong> to enable camera access for Manifold Atlas in iOS (you can also go to iOS <strong>Settings → Privacy &amp; Security → Camera</strong>); when you return to Atlas, camera startup resumes automatically.</p>
+
+    <h3>4. How do I change point-cloud colors or layers?</h3>
+    <p>Open <strong>Settings → Layers</strong> to toggle <strong>RGB point cloud</strong>, <strong>Venue scan</strong> (3DGS, off by default), and <strong>Minimap</strong>. Open <strong>Settings → Picture Settings</strong> and choose under <strong>Point colour</strong>: <strong>RGB</strong>, <strong>Intensity</strong>, <strong>Distance to viewer</strong> (default), or <strong>Coordinate axis</strong>. Non-RGB scalar modes let you pick a <strong>Color ramp</strong> (such as Purple–Green–Yellow, Xray, or Ice blue) and adjust the shared <strong>Range</strong> slider (with or without <strong>Cycle</strong>).</p>
+
+    <h3>5. Does Developer mode collect or upload my data?</h3>
+    <p>Developer mode and diagnostic recordings write their logs and diagnostic records locally on your device only. The app never automatically uploads logs, recordings, camera frames, or diagnostics to us. To share logs for support, open <strong>Settings</strong>, turn ON <strong>Developer mode</strong>, tap the <strong>Export run log</strong> row, then tap the <strong>Export run log</strong> button on that page and choose Mail, Messages, AirDrop, or another destination in the iOS share sheet yourself.</p>
+
+    <h3>6. Does Manifold Atlas require an account or collect my camera images?</h3>
+    <p>No account or sign-in is required. Camera images are processed on your device for localization and AR display and are not uploaded to our servers (camera images are saved into a recording file only if you separately confirm starting a camera calibration recording, and that file also stays on your device unless you export it).</p>
+  </article>
+
+  <article id="zh-cn" lang="zh-CN" aria-labelledby="title-zh">
+    <h1 id="title-zh">Manifold Atlas 技术支持</h1>
+    <p>Manifold Atlas 是一款面向已测绘室内地图的本机增强现实查看工具，可将实体 iPhone 相机与事先扫描的场地地图对齐，并在实时画面上叠加地图点云与三维场地扫描图层。</p>
+
+    <div class="box">
+      <h2 style="margin-top:0">联系我们 / Contact</h2>
+      <p>邮箱：<a href="mailto:support@manifoldtech.cn">support@manifoldtech.cn</a></p>
+      <p>反馈问题时，建议一并提供：iPhone 型号、iOS 版本、「设置 → 资源管理」中对应场地条目里的小灰字地图版本号（若问题与特定地图有关）、预期现象与实际现象。</p>
+      <p>隐私政策：<a href="../privacy/">Manifold Atlas 隐私政策</a>（App 内「设置 → 隐私政策」也可离线查看）。</p>
+      <p>开源与第三方许可声明：<a href="../third-party-notices.txt">第三方许可文本与署名合集</a>（纯文本）。</p>
+    </div>
+
+    <h2>常见问题</h2>
+
+    <h3>1. 如何获取地图？（在线源下载或 ZIP 导入）</h3>
+    <p>定位所需的神经网络模型已随 Manifold Atlas 内置。你可以使用预置的在线示例源，也可以导入 ZIP 地图包：</p>
+    <p>• 在线地图（无需手动填网址）：在首页点击大场地名称打开「选择场地」（Select venue），在「在线地图」分组下点选场地（如「留形总部v2」，点选后自动返回首页）。在首页点「进入场地」（Enter venue）即可按需在线加载；或点首页的「<strong>下载离线包</strong>」（Download offline）把完整地图下载到「本地地图」供断网使用。也可进入「<strong>设置 → 资源管理</strong>」查看在线与本地地图，或到「设置 → <strong>地图来源</strong>」（Map Sources）添加自己的 HTTPS 源地址。</p>
+    <p>• 导入 ZIP 地图包：在 Safari 中下载场地 ZIP 并选择<strong>存储到“文件”</strong>（或经 AirDrop 存入「文件」App）。随后打开 Manifold Atlas → <strong>设置</strong> → <strong>资源管理</strong> → <strong>导入地图</strong>（或直接点首页空态的<strong>导入地图</strong>），选中该 ZIP，等待提示「地图已导入」。</p>
+
+    <h3>2. 为什么进入场地后一直未定位？</h3>
+    <p>真实相机重定位是把实时相机画面与已扫描的场地地图做匹配。请确认：</p>
+    <p>• 你身处这张地图实际测绘的场地内——在没有对应先验地图的位置，相机重定位无法成功。<br>
+    • 已在 iOS「<strong>设置 → 隐私与安全性 → 相机</strong>」中允许 Manifold Atlas 使用相机。<br>
+    • 现场光线充足、能看到明显地标，缓慢移动手机。<br>
+    • 如果要使用真实相机 AR，确认「开发者模式」下的「<strong>虚拟定位</strong>」处于关闭状态。</p>
+    <p>如果你不在场地内、只想查看三维地图内容，可打开<strong>设置</strong>并开启<strong>开发者模式</strong>，在同一组里开启<strong>虚拟定位</strong>，点左上角返回按钮关闭设置后，在首页选中地图并点击<strong>进入场地</strong>。在虚拟定位下，拖动左下角摇杆移动、在画面上拖动转头。退出请点左上角 ✕ 再点「<strong>确认退出</strong>」。场地内无法开关虚拟定位，退出场地后再回设置关闭即可。</p>
+
+    <h3>3. 拒绝了相机权限后还能用什么？</h3>
+    <p>设置、场地列表和资源管理在不授权相机时仍可使用。App 内提示页会显示「<strong>未获得相机权限</strong>」（Camera access denied）以及「<strong>前往系统设置</strong>」（Open Settings）和「<strong>返回选场</strong>」（Back to venues）按钮。点「前往系统设置」为 Manifold Atlas 开启相机权限（也可到 iOS「设置 → 隐私与安全性 → 相机」开启），返回 App 后会自动恢复相机启动。</p>
+
+    <h3>4. 如何调整点云颜色与图层？</h3>
+    <p>在<strong>设置 → 图层</strong>中可开关「RGB 点云」和「场地扫描」。在<strong>设置 → 画面设置</strong>中把「点云上色」切到强度、距离或坐标轴后，即可选择「色带」，并用同一根「范围」滑条调节开/关「循环」时的取值范围。</p>
+
+    <h3>5. 开发者模式会收集或上传我的信息吗？</h3>
+    <p>开发者模式和诊断录制产生的日志与诊断记录只写在手机本机，App 绝不会自动把日志、录制、相机画面或诊断信息上传给我们。如需协助排查，打开<strong>设置</strong>并开启<strong>开发者模式</strong>，在下方开发者区块由你主动点击<strong>导出运行日志</strong>，再在系统分享面板中自行选择邮件等方式发送。</p>
+
+    <h3>6. 需要账号吗？相机会上传照片吗？</h3>
+    <p>不需要注册或登录。相机画面仅在手机本机用于定位与 AR 显示，不会上传到开发者服务器（只有你单独确认开始「相机标定录制」后，相机画面才会随该录制保存在本机，同样不会自动上传）。</p>
+  </article>
+</main>
+</body>
+</html>

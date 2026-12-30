@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Generated verbatim from apps/ios/ui/i18n/{en-US,zh-CN}.jsonc privacy.policy* values (V-1236 review). Upload as atlas/legal/privacy.html. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manifold Atlas Privacy Policy / 隐私政策</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; font: 1rem/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    main { max-inline-size: 46rem; margin-inline: auto; padding: 1.5rem clamp(1rem, 5vw, 2.5rem) 4rem; }
+    nav { display: flex; flex-wrap: wrap; gap: 1rem; margin-block-end: 2rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; }
+    h2 { margin-block: 1.4em .3em; font-size: 1.15rem; }
+    p { overflow-wrap: anywhere; }
+    article + article { margin-block-start: 3rem; padding-block-start: 2rem; border-block-start: 1px solid GrayText; }
+    .box { padding: 1rem 1.2rem; border: 1px solid GrayText; border-radius: .6rem; margin-block: 1rem 1.5rem; }
+  </style>
+</head>
+<body>
+<main>
+  <nav aria-label="Language / 语言">
+    <a href="#en-us" lang="en-US">English</a>
+    <a href="#zh-cn" lang="zh-CN">简体中文</a>
+  </nav>
+  <article id="en-us" lang="en-US">
+    <h1>Manifold Atlas Privacy Policy</h1>
+    <p>In the app (Settings → Privacy Policy), this policy is titled “Atlas Privacy Policy”. On the App Store, the app name is Manifold Atlas (home screen icon label: Atlas).</p>
+    <div class="box">
+      <p style="margin:0">Support / 技术支持: <a href="../support/">Manifold Atlas Support</a> · <a href="mailto:support@manifoldtech.cn">support@manifoldtech.cn</a><br>Open-source notices / 开源许可声明: <a href="../third-party-notices.txt">Third-Party License Notices</a></p>
+    </div>
+    <h2>Accounts and Tracking</h2>
+    <p>Atlas does not require an account or sign-in, create server-side personal profiles, use advertising or third-party analytics SDKs, or track you across apps. Atlas does not automatically upload camera images, point clouds or scene geometry, location trails, recordings, or runtime logs to the developer.</p>
+    <h2>Camera and Positioning</h2>
+    <p>Atlas processes camera images and sensor data on your device to determine your position on a map and display augmented reality overlays. You can turn off camera access for Atlas at any time in iOS Settings → Privacy &amp; Security → Camera. Features that do not need the camera, such as settings, the map list, and resource management, remain available.</p>
+    <h2>Maps, Models, and Preferences</h2>
+    <p>Atlas reads map or runtime model ZIP files you choose through the system file picker. It does not request access to your entire file or photo library. Imported or downloaded offline maps, manually imported runtime models, and cached resources are kept in the app’s private storage for map viewing, positioning, and rendering. Preferences such as language, appearance, and map selection are stored in local settings accessible only to Atlas.</p>
+    <h2>Map Downloads</h2>
+    <p>When a map catalog URL is configured, Atlas uses only HTTPS GET requests to retrieve the catalog, map packages, and on-demand resources from object storage or a content delivery network (CDN). To deliver downloads, the service receives necessary request information such as the source IP address, request URL, standard headers, and download authentication signatures when required. Resources are addressed by map and content digest, not by user or device identifiers. These requests have no body that uploads personal details, camera images, location coordinates, or trails.</p>
+    <h2>On-Device Diagnostics and System Information</h2>
+    <p>Atlas keeps local event and resource request records for troubleshooting and performance checks. When Developer mode is on, rolling runtime logs and simulated delivery records may include event times, elapsed time, CPU and memory usage, thermal and low-power mode states, battery level and charging state, frame timing and stalls, file sizes, and pose values describing device position in map coordinates. Whether or not Developer mode is on, Atlas stores a small local trail of crash or hang clues (including system-provided crash and hang reports) and recent launch events, and keeps a per-venue resource request ledger (object digests, byte counts, durations, and results) while you are inside a venue. File timestamps help verify files, manage caches, and display approximate import times for older maps. Available storage is checked before writes or cache cleanup. Time since device startup helps measure intervals and align capture events.</p>
+    <h2>Recordings and Calibration</h2>
+    <p>When you actively start a standard diagnostic recording in Developer mode, Atlas saves pose samples and session events locally, not camera images. Camera images, camera intrinsics, and pose data are saved locally in protected app storage for a calibration recording (15 or 30 seconds, with an optional short note) only after you separately confirm that recording. Camera previews are not saved to Photos.</p>
+    <h2>Sharing and Third-Party Protection</h2>
+    <p>Other than requests needed to deliver map downloads, Atlas does not proactively disclose user data to third parties. We provide map hosting or delivery services only with information needed for downloads and require the providers we use to protect that information to the same standard as this policy under their applicable terms. Where export controls are available (such as run log export, resource request ledger export, or diagnostic and calibration recording export, including under Developer mode), you can export files yourself through the system share sheet. A copy goes to a third party only if you choose an external destination, where it is handled under the recipient’s or service’s own terms. Temporary export files are cleaned up after sharing ends.</p>
+    <h2>Retention, Deletion, and Backups</h2>
+    <p>In Settings → Resource management, you can clear map caches or delete installed maps that are not in use. You can delete a saved calibration recording in the recording controls. Temporary resource delivery journals are kept for at most 7 days, temporary export copies are removed after sharing ends, and iOS may clear caches when storage is low. App-private diagnostic log, recording, and crash-clue directories are excluded from system backups; other preferences and map files may be backed up according to your system backup settings. Choose Delete App, not Offload App, to remove all of Atlas’s local data and preferences, including standard diagnostic files that have no separate delete control. Copies you have shared must be managed where they were sent.</p>
+    <h2>Privacy Choices and Contact</h2>
+    <p>You can revoke camera access, stop recording, or change the home background at any time. Changing permissions or the background does not delete previously saved content; use the deletion options above. Atlas has no account or server-side personal profile for you to request to delete. For privacy questions or to ask about map request records and how they are retained or deleted, contact us using the developer contact information on the App Store.</p>
+  </article>
+  <article id="zh-cn" lang="zh-CN">
+    <h1>Manifold Atlas 隐私政策</h1>
+    <p>App 内「设置 → 隐私政策」中标题为「Atlas 隐私政策」；App Store 商店名为 Manifold Atlas（桌面图标下方名称为 Atlas）。</p>
+    <div class="box">
+      <p style="margin:0">Support / 技术支持: <a href="../support/">Manifold Atlas Support</a> · <a href="mailto:support@manifoldtech.cn">support@manifoldtech.cn</a><br>Open-source notices / 开源许可声明: <a href="../third-party-notices.txt">Third-Party License Notices</a></p>
+    </div>
+    <h2>账号与跟踪</h2>
+    <p>Atlas 无需注册或登录，不建立服务端个人档案，不使用广告或第三方统计分析 SDK，也不跨 App 跟踪。Atlas 不会自动向开发者上传相机画面、点云或场景几何、位置轨迹、录制或运行日志。</p>
+    <h2>相机与定位</h2>
+    <p>Atlas 在设备上处理相机画面与传感器数据，用于确定设备在地图中的位置并叠加增强现实内容。你可随时在 iOS「设置 → 隐私与安全性 → 相机」关闭 Atlas 的相机权限。关闭后，设置、查看地图列表和资源管理等不需要相机的功能仍可使用。</p>
+    <h2>地图、模型与偏好</h2>
+    <p>Atlas 通过系统文件选择器读取你主动选取的地图 ZIP 或运行模型 ZIP，不索取整个文件库或照片库的访问权限。导入或下载的离线地图、手动导入的运行模型及缓存保存在 App 私有存储中，用于查看地图、定位和渲染。语言、外观和地图选择等偏好存入仅供 Atlas 读写的本机设置。</p>
+    <h2>地图下载</h2>
+    <p>配置地图目录地址后，Atlas 仅通过 HTTPS GET 向对象存储或内容分发网络（CDN）请求地图目录、地图包及按需资源。服务方为完成下载会收到源 IP、请求 URL、常规请求头及下载鉴权签名（如有）等必要信息；资源按地图与内容摘要寻址，不以用户或设备标识寻址。请求没有上传个人资料、相机画面、位置坐标或轨迹的请求体。</p>
+    <h2>本地诊断与系统信息</h2>
+    <p>Atlas 会在本机记录排障与性能检查所需的事件和资源请求。开启开发者模式后，滚动保留的运行日志与模拟分发记录可能包含事件时间、时长、CPU 与内存占用、发热与低电量模式状态、电量与充电状态、帧耗时与卡顿、文件大小，以及设备在地图坐标系中的位姿数值。无论开发者模式是否开启，App 都在本机保留少量崩溃或卡顿线索（含系统提供的崩溃与卡顿报告）及近期启动事件线索，并在你身处场地期间记录场地资源请求账本（对象摘要、字节数、耗时与结果）。文件时间戳用于校验、管理缓存及显示旧地图的近似导入时间；可用磁盘空间用于判断写入与清缓存；设备启动后的计时信息用于测量间隔与对齐采集事件。</p>
+    <h2>录制与标定</h2>
+    <p>在开发者模式中主动开始普通诊断录制时，Atlas 在本机保存位姿样本和会话事件，不保存相机图片；单独确认开始相机标定录制后，才会把该标定录制（15 或 30 秒，可附简短备注）的相机画面、相机内参和位姿数据保存在本机受保护存储中。相机预览不会写入系统相册。</p>
+    <h2>分享与第三方保护</h2>
+    <p>除完成地图下载所需的请求外，Atlas 不会主动向第三方披露用户数据。我们仅向地图托管或分发服务提供下载所需信息，并要求我们选用的服务方按适用条款提供与本政策同等的保护。在界面提供导出入口时（例如开发者模式下的运行日志导出、资源请求账本导出，或诊断与标定录制导出），你可以通过系统分享面板自行导出文件；只有当你选择外部目的地时，才会将该副本交给所选接收方或服务，由对方按其自身条款处理。临时导出文件会在分享结束后清理。</p>
+    <h2>保留、删除与备份</h2>
+    <p>你可在「设置 → 资源管理」清理地图缓存或删除未在使用的已安装地图。已保存的标定录制可在录制入口删除；临时资源分发日志最多保留 7 天，临时导出副本在分享结束后删除，iOS 也可能在空间紧张时清理缓存。App 私有的诊断日志、录制和崩溃线索目录已设置为不参与系统备份，其余偏好与地图文件可能按你的系统备份设置备份。使用「删除 App」而非「卸载 App」可清除 Atlas 的全部本机数据与偏好，包括没有单独删除入口的普通诊断文件。已主动分享的副本需在接收方处管理。</p>
+    <h2>隐私选择与联系</h2>
+    <p>你可随时撤回相机权限、停止录制或更换首页背景。更改权限或背景不会自动删除此前保存的内容，可按上述方式清理。Atlas 没有账号或服务端个人档案需要申请删除。如有隐私问题，或希望了解地图请求记录及其保留或删除方式，请通过 App Store 上公布的开发者联系方式联系我们。</p>
+  </article>
+</main>
+</body>
+</html>
